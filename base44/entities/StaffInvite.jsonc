@@ -1,0 +1,59 @@
+{
+  "name": "StaffInvite",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "administrator",
+        "editor"
+      ],
+      "enumColors": [
+        "purple",
+        "blue"
+      ],
+      "default": "editor"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "claimed"
+      ],
+      "enumColors": [
+        "yellow",
+        "green"
+      ],
+      "default": "pending"
+    }
+  },
+  "required": [
+    "email",
+    "level"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

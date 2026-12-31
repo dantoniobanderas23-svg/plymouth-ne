@@ -1,0 +1,143 @@
+{
+  "name": "JobOpening",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "employment_type": {
+      "type": "string",
+      "enum": [
+        "Full-time",
+        "Part-time",
+        "Seasonal",
+        "Temporary"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "green",
+        "yellow"
+      ],
+      "default": "Full-time"
+    },
+    "application_instructions": {
+      "type": "string"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "contact_info": {
+      "type": "string"
+    },
+    "application_file_uri": {
+      "type": "string"
+    },
+    "application_file_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "filled",
+        "closed"
+      ],
+      "enumColors": [
+        "green",
+        "blue",
+        "gray"
+      ],
+      "default": "open"
+    }
+  },
+  "required": [
+    "title",
+    "status"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.status": "open"
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

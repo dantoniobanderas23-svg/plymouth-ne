@@ -1,0 +1,152 @@
+{
+  "name": "Event",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "start_time": {
+      "type": "string"
+    },
+    "end_time": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Board Meeting",
+        "Community Event",
+        "Public Hearing",
+        "Holiday",
+        "Utility",
+        "Recreation",
+        "Other"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "yellow",
+        "red",
+        "pink",
+        "green",
+        "gray"
+      ],
+      "default": "Other"
+    },
+    "image_url": {
+      "type": "string"
+    },
+    "contact_info": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "published"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ],
+      "default": "published"
+    }
+  },
+  "required": [
+    "title",
+    "date"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.status": {
+            "$ne": "draft"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

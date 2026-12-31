@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 97%;
+    --foreground: 215 20% 16%;
+    --card: 210 20% 97%;
+    --card-foreground: 215 20% 16%;
+    --popover: 210 20% 97%;
+    --popover-foreground: 215 20% 16%;
+    --primary: 211 60% 44%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 20% 16%;
+    --secondary-foreground: 210 20% 97%;
+    --muted: 210 15% 91%;
+    --muted-foreground: 215 10% 42%;
+    --accent: 215 15% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 15% 84%;
+    --input: 210 15% 84%;
+    --ring: 211 60% 44%;
+    --chart-1: 211 60% 44%;
+    --chart-2: 215 15% 50%;
+    --chart-3: 215 20% 16%;
+    --chart-4: 210 20% 80%;
+    --chart-5: 211 70% 35%;
+    --radius: 0.625rem;
+    --font-heading: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 36 33% 95%;
+    --sidebar-foreground: 110 6% 18%;
+    --sidebar-primary: 28 50% 64%;
+    --sidebar-primary-foreground: 110 6% 18%;
+    --sidebar-accent: 131 26% 42%;
+    --sidebar-accent-foreground: 36 33% 97%;
+    --sidebar-border: 36 15% 85%;
+    --sidebar-ring: 28 50% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .plat-grid {
+    background-image: 
+      linear-gradient(rgba(30, 58, 95, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(30, 58, 95, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}

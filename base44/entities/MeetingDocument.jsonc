@@ -1,0 +1,135 @@
+{
+  "name": "MeetingDocument",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Meeting title, e.g. Village Board Meeting"
+    },
+    "document_type": {
+      "type": "string",
+      "enum": [
+        "agenda",
+        "minutes"
+      ],
+      "enumColors": [
+        "blue",
+        "purple"
+      ],
+      "default": "agenda"
+    },
+    "meeting_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "description": {
+      "type": "string"
+    },
+    "file_uri": {
+      "type": "string",
+      "description": "Private storage URI of the uploaded PDF"
+    },
+    "file_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "published"
+      ],
+      "enumColors": [
+        "gray",
+        "green"
+      ],
+      "default": "draft"
+    }
+  },
+  "required": [
+    "title",
+    "document_type",
+    "meeting_date",
+    "file_uri"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.status": "published"
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "user_condition": {
+            "data.staff_level": "editor"
+          }
+        },
+        {
+          "user_condition": {
+            "data.staff_level": "administrator"
+          }
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

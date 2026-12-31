@@ -1,0 +1,44 @@
+{
+  "properties": {
+    "role": {
+      "type": "string",
+      "description": "The role of the user in the app",
+      "enum": [
+        "admin",
+        "user"
+      ]
+    },
+    "staff_level": {
+      "type": "string",
+      "description": "Village staff permission level: administrator or editor",
+      "enum": [
+        "administrator",
+        "editor"
+      ],
+      "rls": {
+        "update": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    },
+    "access_disabled": {
+      "type": "boolean",
+      "description": "Set by an administrator to block a former employee from the admin dashboard",
+      "default": false,
+      "rls": {
+        "update": {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "role"
+  ],
+  "name": "User",
+  "type": "object"
+}

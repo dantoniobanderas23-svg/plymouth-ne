@@ -1,0 +1,1 @@
+export async function openPrivateFile(u) { if (!u) throw new Error("Missing file URI."); const base = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, ""); window.open(/^https?:\/\//i.test(u) ? u : `${base}${u.startsWith("/") ? "" : "/"}${u}`, "_blank", "noopener,noreferrer"); }
