@@ -27,7 +27,7 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#F8FAFC]/10">
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
-              <img src="https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b5283448f_ChatGPTImageJul10202603_42_35PM.png" alt="Village of Plymouth logo" className="w-12 h-12 object-contain" />
+              <img src="/images/b5283448f_ChatGPTImageJul10202603_42_35PM.png" alt="Village of Plymouth logo" className="w-12 h-12 object-contain" />
               <div>
                 <span className="font-heading font-semibold text-base block">Plymouth</span>
                 <span className="text-[10px] text-[#F8FAFC]/40 tracking-widest uppercase">Nebraska · 68424</span>

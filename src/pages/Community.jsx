@@ -6,17 +6,17 @@ import {
   Trees, Flame, GraduationCap, Church, Landmark, Home, Clock, MapPin, Phone, ArrowUpRight, Globe,
 } from "lucide-react";
 
-const PARK_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/5d738bd37_generated_image.png";
-const LEISURE_LAKE_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/86e45cc77_LeisureLake.jpg";
-const CUB_CREEK_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/79cf9cc52_CubCreek.jpg";
-const EAST_PARK_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/e83957648_EastPark.jpg";
-const WEST_PARK_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/7614c3f3e_WestPark.jpg";
-const SPLASH_PAD_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/f644fa141_Splashpad.jpg";
-const POHLMANN_PARK_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/9d5fac2ab_PohlmannPark.jpg";
-const TRI_COUNTY_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b08eccf29_TriCountySchool.jpg";
-const ST_PAULS_SCHOOL_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/4a111c4f4_StPaulsLutheranSchool.jpg";
-const CEMETERY_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/cb90132d1_WoodLawnCemetery.jpg";
-const HOUSING_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/d23193d13_MapleLeafHousing.jpg";
+const PARK_IMG = "/images/5d738bd37_generated_image.png";
+const LEISURE_LAKE_IMG = "/images/86e45cc77_LeisureLake.jpg";
+const CUB_CREEK_IMG = "/images/79cf9cc52_CubCreek.jpg";
+const EAST_PARK_IMG = "/images/e83957648_EastPark.jpg";
+const WEST_PARK_IMG = "/images/7614c3f3e_WestPark.jpg";
+const SPLASH_PAD_IMG = "/images/f644fa141_Splashpad.jpg";
+const POHLMANN_PARK_IMG = "/images/9d5fac2ab_PohlmannPark.jpg";
+const TRI_COUNTY_IMG = "/images/b08eccf29_TriCountySchool.jpg";
+const ST_PAULS_SCHOOL_IMG = "/images/4a111c4f4_StPaulsLutheranSchool.jpg";
+const CEMETERY_IMG = "/images/cb90132d1_WoodLawnCemetery.jpg";
+const HOUSING_IMG = "/images/d23193d13_MapleLeafHousing.jpg";
 
 const parks = [
   { name: "East Park", desc: "Neighborhood green space for recreation and relaxation.", img: EAST_PARK_IMG },
@@ -34,7 +34,7 @@ const worship = [
     address: "106 East Hwy 4, PO Box 21, Plymouth, NE 68424",
     phone: "402-656-3003",
     website: "https://www.stpaulsplymouth.org",
-    img: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/45d754e7c_StPaulsevangelicallutheranchurch.jpg",
+    img: "/images/45d754e7c_StPaulsevangelicallutheranchurch.jpg",
   },
   {
     name: "Peace United Methodist Church",
@@ -42,7 +42,7 @@ const worship = [
     address: "103 E. Main, PO Box 400, Plymouth, NE 68424",
     phone: "402-656-4765",
     website: "https://www.greatplainsumc.org/churchdetail/311116",
-    img: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/ffea8f0d4_PeaceUnitedMethodistchurch.jpg",
+    img: "/images/ffea8f0d4_PeaceUnitedMethodistchurch.jpg",
   },
   {
     name: "Peace Lutheran Church",
@@ -50,7 +50,7 @@ const worship = [
     address: "72165 573rd Ave, Plymouth, NE 68424",
     phone: "402-656-4815",
     website: "https://peaceofplymouth.org",
-    img: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/9d4bd1a72_generated_image.png",
+    img: "/images/9d4bd1a72_generated_image.png",
   },
 ];
 

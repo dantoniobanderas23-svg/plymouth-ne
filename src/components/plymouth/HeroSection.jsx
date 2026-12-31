@@ -5,11 +5,11 @@ import { Link } from "react-router-dom";
 import { useSiteContent, lines } from "@/hooks/useSiteContent";
 
 const slides = [
-  { src: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/c44a240cc_Welcomesign.jpg", alt: "Plymouth Welcomes You sign" },
-  { src: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/f644fa141_Splashpad.jpg", alt: "Plymouth splash pad and playground" },
-  { src: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/e83957648_EastPark.jpg", alt: "East Park playground in Plymouth" },
-  { src: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/7614c3f3e_WestPark.jpg", alt: "West Park playground in Plymouth" },
-  { src: "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/9d5fac2ab_PohlmannPark.jpg", alt: "Pohlmann Park welcome sign in Plymouth" },
+  { src: "/images/c44a240cc_Welcomesign.jpg", alt: "Plymouth Welcomes You sign" },
+  { src: "/images/f644fa141_Splashpad.jpg", alt: "Plymouth splash pad and playground" },
+  { src: "/images/e83957648_EastPark.jpg", alt: "East Park playground in Plymouth" },
+  { src: "/images/7614c3f3e_WestPark.jpg", alt: "West Park playground in Plymouth" },
+  { src: "/images/9d5fac2ab_PohlmannPark.jpg", alt: "Pohlmann Park welcome sign in Plymouth" },
 ];
 
 const DEFAULT_BULLETIN = [

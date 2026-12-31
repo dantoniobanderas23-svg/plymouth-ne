@@ -16,7 +16,7 @@ import { base44 } from "@/api/base44Client";
 import { useAuth } from "@/lib/AuthContext";
 import { isAdministrator, displayName } from "@/lib/adminAccess";
 
-const LOGO = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b5283448f_ChatGPTImageJul10202603_42_35PM.png";
+const LOGO = "/images/b5283448f_ChatGPTImageJul10202603_42_35PM.png";
 
 const navItems = [
   { label: "Dashboard", path: "/admin/dashboard", icon: LayoutDashboard },

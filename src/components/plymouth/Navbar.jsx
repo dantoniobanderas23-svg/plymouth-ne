@@ -40,7 +40,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-[4vw] lg:px-[8vw]">
         <div className="flex items-center justify-between h-16 lg:h-20">
           <Link to="/" className="flex items-center gap-3 group">
-            <img src="https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b5283448f_ChatGPTImageJul10202603_42_35PM.png" alt="Village of Plymouth logo" className="w-11 h-11 object-contain transition-transform group-hover:scale-105" />
+            <img src="/images/b5283448f_ChatGPTImageJul10202603_42_35PM.png" alt="Village of Plymouth logo" className="w-11 h-11 object-contain transition-transform group-hover:scale-105" />
             <div className="leading-tight">
               <span className="font-heading font-semibold text-[#1e3a5f] text-base lg:text-lg tracking-tight">
                 Plymouth

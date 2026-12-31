@@ -8,27 +8,27 @@ const forms = [
   {
     title: "Utility Service Application & Agreement",
     description: "Start new water, sewer, and garbage utility service at a Plymouth address.",
-    url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/24a22b352_Forms-UtilityServiceApplication-Agreement.pdf",
+    url: "/files/24a22b352_Forms-UtilityServiceApplication-Agreement.pdf",
   },
   {
     title: "Automatic Payment Authorization (ACH)",
     description: "Set up automatic monthly deduction from your bank account for utility bills.",
-    url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/90a1bb0c1_Forms-AutomaticPaymentAuthorizationForm.pdf",
+    url: "/files/90a1bb0c1_Forms-AutomaticPaymentAuthorizationForm.pdf",
   },
   {
     title: "Dog License Application",
     description: "Annual dog license required for all dogs over 6 months within village limits. Due by May 1st.",
-    url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/3f3fc65e0_Forms-DogLicienceApplication.pdf",
+    url: "/files/3f3fc65e0_Forms-DogLicienceApplication.pdf",
   },
   {
     title: "Building Permit Application",
     description: "Required for any structural change, new construction, fence, deck, demolition, or moving of structures.",
-    url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/c3b57abb0_Forms-BuildingPermitApplication.pdf",
+    url: "/files/c3b57abb0_Forms-BuildingPermitApplication.pdf",
   },
   {
     title: "Community Center Rental Agreement",
     description: "Rent the Village Banquet Room, Auditorium, or entire Community Building for events.",
-    url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/a3bb1c198_Forms-CommunityCenterRentalPolicyCleaningDuties.pdf",
+    url: "/files/a3bb1c198_Forms-CommunityCenterRentalPolicyCleaningDuties.pdf",
   },
 ];
 

@@ -12,7 +12,7 @@ import { Label } from "@/components/ui/label";
 import { base44 } from "@/api/base44Client";
 import { Loader2, Lock, Mail, ShieldCheck, LogIn } from "lucide-react";
 
-const LOGO = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b5283448f_ChatGPTImageJul10202603_42_35PM.png";
+const LOGO = "/images/b5283448f_ChatGPTImageJul10202603_42_35PM.png";
 
 export default function AdminLogin() {
   const { user, isAuthenticated, isLoadingAuth, authChecked } = useAuth();

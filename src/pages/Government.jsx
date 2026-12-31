@@ -76,16 +76,16 @@ const communityBoards = [
 ];
 
 const ordinances = [
-  { chapter: "Chapter 1 — Civil Administration", desc: "Village administration, the Village Board, powers and duties, and public meeting procedures.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/10929ae9f_PLY1ADMINNF.docx" },
-  { chapter: "Chapter 2 — Boards & Public Facilities", desc: "Board of Health, Library Board, and other public facility boards and their duties.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/851b64eec_PLY2BDSPUBFACNF.docx" },
-  { chapter: "Chapter 3 — Misdemeanors", desc: "General misdemeanors, disorderly conduct, nuisance, and public safety offenses.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/43aafabef_PLY3MISDEMEANORSNF.docx" },
-  { chapter: "Chapter 4 — Vehicles & Traffic", desc: "Traffic regulations, speed limits, parking, and vehicle ordinances.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/40d6d36f4_PLY4VEHTRAFFNF.docx" },
-  { chapter: "Chapter 5 — Business Regulations", desc: "Alcoholic beverages, licensing, and regulations for businesses operating in the village.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/c3e17aabf_PLY5BUSINESSNF.docx" },
-  { chapter: "Chapter 6 — Public Ways & Property", desc: "Municipal property, streets, obstructions, and public right-of-way regulations.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/260e31897_PLY6PUBWAYSNF.docx" },
-  { chapter: "Chapter 7 — Public Utilities", desc: "Water, sewer, billing, and village-operated public utility ordinances.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/4350300e0_PLY7PUBUTILNF.docx" },
-  { chapter: "Chapter 8 — Fire Regulations", desc: "Fire department, fire prevention, hazardous materials, and fireworks regulations.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/cc9d7ed0b_PLY8FIREREGSNF.docx" },
-  { chapter: "Chapter 9 — Building Regulations", desc: "Permit requirements, inspection procedures, and adopted building codes.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/5239b6d9c_PLY9BLDGREGSNF.docx" },
-  { chapter: "Chapter 10 — General Index", desc: "Full alphabetical index of the Plymouth Village Code.", url: "https://media.base44.com/files/public/6a42d4792fba96a6b80eb92d/bec2664ac_PLYINDEX.xlsx" },
+  { chapter: "Chapter 1 — Civil Administration", desc: "Village administration, the Village Board, powers and duties, and public meeting procedures.", url: "/files/10929ae9f_PLY1ADMINNF.docx" },
+  { chapter: "Chapter 2 — Boards & Public Facilities", desc: "Board of Health, Library Board, and other public facility boards and their duties.", url: "/files/851b64eec_PLY2BDSPUBFACNF.docx" },
+  { chapter: "Chapter 3 — Misdemeanors", desc: "General misdemeanors, disorderly conduct, nuisance, and public safety offenses.", url: "/files/43aafabef_PLY3MISDEMEANORSNF.docx" },
+  { chapter: "Chapter 4 — Vehicles & Traffic", desc: "Traffic regulations, speed limits, parking, and vehicle ordinances.", url: "/files/40d6d36f4_PLY4VEHTRAFFNF.docx" },
+  { chapter: "Chapter 5 — Business Regulations", desc: "Alcoholic beverages, licensing, and regulations for businesses operating in the village.", url: "/files/c3e17aabf_PLY5BUSINESSNF.docx" },
+  { chapter: "Chapter 6 — Public Ways & Property", desc: "Municipal property, streets, obstructions, and public right-of-way regulations.", url: "/files/260e31897_PLY6PUBWAYSNF.docx" },
+  { chapter: "Chapter 7 — Public Utilities", desc: "Water, sewer, billing, and village-operated public utility ordinances.", url: "/files/4350300e0_PLY7PUBUTILNF.docx" },
+  { chapter: "Chapter 8 — Fire Regulations", desc: "Fire department, fire prevention, hazardous materials, and fireworks regulations.", url: "/files/cc9d7ed0b_PLY8FIREREGSNF.docx" },
+  { chapter: "Chapter 9 — Building Regulations", desc: "Permit requirements, inspection procedures, and adopted building codes.", url: "/files/5239b6d9c_PLY9BLDGREGSNF.docx" },
+  { chapter: "Chapter 10 — General Index", desc: "Full alphabetical index of the Plymouth Village Code.", url: "/files/bec2664ac_PLYINDEX.xlsx" },
 ];
 
 export default function Government() {

@@ -31,7 +31,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <img
-                src="https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/b5283448f_ChatGPTImageJul10202603_42_35PM.png"
+                src="/images/b5283448f_ChatGPTImageJul10202603_42_35PM.png"
                 alt="Village of Plymouth logo"
                 className="w-12 h-12 object-contain"
               />

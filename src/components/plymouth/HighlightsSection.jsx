@@ -4,7 +4,7 @@ import { MapPin, Users, Landmark, Phone, ArrowRight, PlayCircle } from "lucide-r
 import { Link } from "react-router-dom";
 import { useSiteContent, useSiteContact, paragraphs } from "@/hooks/useSiteContent";
 
-const FARMLAND_IMG = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/625ed6ed8_PlymouthArialPicture2.jpg";
+const FARMLAND_IMG = "/images/625ed6ed8_PlymouthArialPicture2.jpg";
 
 export default function HighlightsSection() {
   const { get } = useSiteContent();

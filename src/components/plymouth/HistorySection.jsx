@@ -1,9 +1,9 @@
 import React from "react";
 import { Landmark } from "lucide-react";
 
-const WELCOME_SIGN = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/c44a240cc_Welcomesign.jpg";
-const HISTORICAL_MARKER = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/ed5c8b832_download-1.jpg";
-const GATLING_GUN = "https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/9090c3326_PlymouthHistoricalGattlenGun.jpg";
+const WELCOME_SIGN = "/images/c44a240cc_Welcomesign.jpg";
+const HISTORICAL_MARKER = "/images/ed5c8b832_download-1.jpg";
+const GATLING_GUN = "/images/9090c3326_PlymouthHistoricalGattlenGun.jpg";
 
 const historyChapters = [
   {

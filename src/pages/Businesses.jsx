@@ -107,10 +107,10 @@ export default function Businesses() {
           <div className="relative max-w-7xl mx-auto px-[4vw] lg:px-[8vw]">
             <div className="grid sm:grid-cols-2 gap-4 mb-10">
               <div className="rounded-2xl overflow-hidden h-48 lg:h-64">
-                <img src="https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/e2b5ec58e_MainStreet.jpg" alt="Plymouth main street" className="w-full h-full object-cover" />
+                <img src="/images/e2b5ec58e_MainStreet.jpg" alt="Plymouth main street" className="w-full h-full object-cover" />
               </div>
               <div className="rounded-2xl overflow-hidden h-48 lg:h-64">
-                <img src="https://media.base44.com/images/public/6a42d4792fba96a6b80eb92d/625ed6ed8_PlymouthArialPicture2.jpg" alt="Aerial view of Plymouth, Nebraska" className="w-full h-full object-cover" />
+                <img src="/images/625ed6ed8_PlymouthArialPicture2.jpg" alt="Aerial view of Plymouth, Nebraska" className="w-full h-full object-cover" />
               </div>
             </div>
             {/* Search & Filters */}
