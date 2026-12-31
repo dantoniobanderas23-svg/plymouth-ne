@@ -66,14 +66,13 @@ const AuthenticatedApp = () => {
       <Route path="/contact" element={<Contact />} />
       <Route path="/employment" element={<Employment />} />
 
-      <Route path="/admin" element={<AdminLogin />} />
+      <Route path="/admin" element={<AdminDashboard />} />
       <Route path="/login" element={<Login />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
       <Route path="/mfa" element={<Mfa />} />
 
-      <Route element={<RequireStaff />}>
-        <Route element={<AdminLayout />}>
+      <Route element={<AdminLayout />}>
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
           <Route path="/admin/content" element={<AdminContent />} />
           <Route path="/admin/agendas" element={<AdminAgendas />} />
@@ -82,7 +81,6 @@ const AuthenticatedApp = () => {
           <Route path="/admin/jobs" element={<AdminJobs />} />
           <Route path="/admin/employees" element={<AdminEmployees />} />
         </Route>
-      </Route>
 
       <Route path="*" element={<PageNotFound />} />
     </Routes>
