@@ -1,4 +1,61 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
-async function fetchJson(url, fallback) { if (!API_BASE) return fallback; const r = await fetch(url); if (!r.ok) throw new Error(r.status); return r.json(); }
-export const appClient = { entities: { MeetingDocument: { async filter(q = {}, opt = {}) { const d = await fetchJson(`${API_BASE}/api/meeting-documents`, { items: [] }); const items = (Array.isArray(d) ? d : d.items || []).filter(x => Object.entries(q).every(([k,v]) => x?.[k] === v)); return { items: items.slice(0, opt.limit ?? items.length) }; } } } };
+// Standalone local stub replacing the Base44 SDK client.
+// Keeps public pages rendering cleanly without a Base44 backend.
+
+const emptyList = async () => [];
+const emptyObject = async () => ({});
+const emptyCount = async () => 0;
+
+const createEntityStub = () => ({
+  list: emptyList,
+  filter: emptyList,
+  get: async () => null,
+  count: emptyCount,
+  create: emptyObject,
+  update: emptyObject,
+  delete: emptyObject,
+});
+
+const entities = new Proxy(
+  {},
+  {
+    get: (_target, prop) => {
+      if (prop === 'then') return undefined;
+      return createEntityStub();
+    },
+  }
+);
+
+export const appClient = {
+  entities,
+  auth: {
+    me: async () => null,
+    isAuthenticated: () => false,
+    setToken: () => {},
+    logout: () => {},
+    redirectToLogin: () => {},
+    loginViaEmailPassword: async () => {
+      throw new Error('Authentication backend is not connected yet.');
+    },
+    loginWithProvider: () => {},
+    register: async () => {
+      throw new Error('Registration backend is not connected yet.');
+    },
+    verifyOtp: async () => {
+      throw new Error('OTP verification backend is not connected yet.');
+    },
+    resendOtp: async () => {},
+    resetPasswordRequest: async () => {},
+    resetPassword: async () => {},
+  },
+  functions: {
+    invoke: async () => ({ data: null }),
+  },
+  integrations: {
+    Core: {
+      UploadPublicFile: async () => ({ file_url: '' }),
+      UploadPrivateFile: async () => ({ file_uri: '' }),
+    },
+  },
+};
+
 export const base44 = appClient;
